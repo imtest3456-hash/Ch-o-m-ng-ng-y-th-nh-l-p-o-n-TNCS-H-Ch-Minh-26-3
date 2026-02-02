@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chào mừng 26/3</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4fff6;
+            color: #14532d;
+        }
+
+        /* HEADER */
+        header {
+            background: 
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 20px;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        /* SECTION */
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-left: 8px solid #22c55e;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-radius: 6px;
+        }
+
+        .box h2 {
+            color: #166534;
+            margin-top: 0;
+        }
+
+        .box p {
+            line-height: 1.8;
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        /* QUOTE */
+        .quote {
+            background: #dcfce7;
+            padding: 30px;
+            border-radius: 8px;
+            font-size: 20px;
+            text-align: center;
+            font-weight: bold;
+            color: #166534;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #15803d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+.image-box {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+.box {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-left: 6px solid #22c55e;
+    border-radius: 8px;
+}
+
+/* GALLERY GRID */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+
+    overflow: hidden;
+    max-height: 480px; /* CHỈ HIỆN 2 ẢNH */
+    transition: max-height 0.6s ease;
+}
+
+/* KHI MỞ RỘNG */
+.gallery.open {
+    max-height: 20443300px;
+}
+
+/* ẢNH */
+.gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* NÚT */
+.toggle-btn {
+    margin: 20px auto 0;
+    display: block;
+    background: #22c55e;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.toggle-btn:hover {
+    background: #16a34a;
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://sf-static.upanhlaylink.com/img/image_202602015c8db1bff1b4ddcd0dab8f05e7ea365b.jpg" alt="IMG_20260201_131743.jpg">
+</header>
+ <h2>CHÀO MỪNG NGÀY THÀNH LẬP</h2>
+    <h2>ĐOÀN TNCS HỒ CHÍ MINH</h2>
+    <p>26/3/1931 – 26/3/2026</p>
+
+<section>
+
+    <div class="box">
+        <h2>🌟 Ý nghĩa ngày 26/3</h2>
+        <p>
+            Ngày 26/3/1931 là dấu mốc lịch sử quan trọng, đánh dấu sự ra đời của
+            Đoàn Thanh niên Cộng sản Hồ Chí Minh – tổ chức chính trị – xã hội của
+            thanh niên Việt Nam do Đảng và Bác Hồ sáng lập, rèn luyện và lãnh đạo.
+        </p>
+        <p>
+            Trải qua hơn 90 năm xây dựng và trưởng thành, Đoàn TNCS Hồ Chí Minh
+            luôn là lực lượng xung kích, đi đầu trong học tập, lao động sáng tạo,
+            bảo vệ Tổ quốc và xây dựng đất nước.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>🔥 Tuổi trẻ hôm nay</h2>
+        <p>
+            Tuổi trẻ Việt Nam ngày nay mang trong mình khát vọng cống hiến,
+            tinh thần tiên phong và trách nhiệm với cộng đồng. Mỗi đoàn viên,
+            thanh niên luôn nỗ lực học tập, rèn luyện đạo đức, trau dồi kỹ năng,
+            xứng đáng là thế hệ kế tục sự nghiệp cách mạng vẻ vang của cha anh.
+        </p>
+    </div>
+    <section class="box">
+    <h2>📸 Hình ảnh hoạt động 26/3</h2>
+
+    <!-- GALLERY -->
+    <div class="gallery" id="gallery">
+<div class="image-box">
+    
+<img src="https://sf-static.upanhlaylink.com/img/image_202602018ca69eb901438e3b5b0acaeb57bc6145.jpg" alt="Messenger_creation_080B6E16-0086-4A4E-89EA-F798CB994854.jpeg" width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_202602018937bc9a367698c3985dbe086fecf6f8.jpg" alt="Messenger_creation_960CAFFA-1EF2-4982-8D5C-ECFCB630A73C.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201b76420e14722ed4362696baf339ce975.jpg" alt="Messenger_creation_C10E9E0F-812F-4A3A-B620-198CEEA3C67E.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201466ba9bc6824c72ab8ef5e53bad00bcc.jpg" alt="Messenger_creation_3BDE98B3-8CB8-4035-BB50-751330768862.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201000c55b4c24b23de6598e64860c7bff6.jpg" alt="Messenger_creation_A0E9EC87-3157-42DA-A8F2-4154E2570206.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201246ad24f6b139fd710c367d388084ed3.jpg" alt="Messenger_creation_2797429F-D3DD-4D13-A656-D71AF75A1E38.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_2026020101ccd978db52669bd6dacaac2043ae62.jpg" alt="Messenger_creation_410D79CC-58BA-4334-A8C5-BCBF6FB4DA61.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201e2d9440ad79b0403e3448620eebfcd3b.jpg" alt="Messenger_creation_77FCB2BC-3F27-4559-9E11-2E2B27B725FF.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_202602012129695f3639279e4b9124a3fa19ee0d.jpg" alt="Messenger_creation_1763DAC2-ACD5-4204-8161-D432BE1109C0.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201208e3bb45f1b5e0a775f707c7b7215d0.jpg" alt="Messenger_creation_5E964968-B273-49C7-82D5-269F8F3BAE7C.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_2026020102e86668ebbb3ab26c1b67b94972b491.jpg" alt="Messenger_creation_84E62C3C-4BCA-4D90-A859-AA9BC74F4716.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_202602016b0e812267c7ee9c1b2d88ceaed77ba8.jpg" alt="Messenger_creation_C7C87E67-69C2-4023-AF8D-924678F6248B.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_202602012b61742f0fcac0d43f20054c85e8ed85.jpg" alt="Messenger_creation_4920278B-2DDE-40C9-AF31-F8F4C4FFDD02.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_2026020128ebf893de53665e9ade90145c89e0da.jpg" alt="Messenger_creation_DF04F06E-69EC-4505-829F-3953C08423CF.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201009a72dcc435d7c2185ffaa41ae11c31.jpg" alt="Messenger_creation_F676FF3F-E754-48C1-AF32-1ECB733433EA.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201eeb7283661560d2e54de87ea9218ac84.jpg" alt="Messenger_creation_E95BCE61-4E71-405E-9F65-5C71B4B7AC25.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201194c706b43c789a894876bb297155197.jpg" alt="Messenger_creation_0F98431F-078E-4BC3-B4C7-CC6871EB3F17.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201c4a28957f148171533b4cd7bae21a6f4.jpg" alt="Messenger_creation_D475D6B1-88C8-4E4A-94BB-F16A3F3C0175.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201311c9a30e7aa2c31c1c611c31915ba93.jpg" alt="Messenger_creation_D349931A-FE97-4644-9D88-02AE46492D2C.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_20260201072bf8ee4b196972e6a7956962cc314c.jpg" alt="Messenger_creation_DF4983BD-0961-408F-BB56-D31DFA67BCDF.jpeg"width="80%" height="auto">
+<img src="https://sf-static.upanhlaylink.com/img/image_2026020116848263636819a70b8417e91ff6b942.jpg" alt="Messenger_creation_0A75C4A3-7DB1-4605-941C-ADE3A7EE0664.jpeg"width="80%" height="auto">
+</div>
+<!-- NÚT -->
+    <button class="toggle-btn" onclick="toggleGallery()">
+        Xem thêm ▼
+    </button>
+</section>
+</div>
+    <div class="quote">
+        “Đâu cần thanh niên có, đâu khó có thanh niên”
+    </div>
+
+    <div class="box">
+        <h2>💚 Quyết tâm của đoàn viên</h2>
+        <p>
+            Nhân dịp kỷ niệm ngày thành lập Đoàn TNCS Hồ Chí Minh 26/3, mỗi đoàn viên
+            và thanh niên quyết tâm phát huy tinh thần xung kích, sáng tạo,
+            ra sức thi đua học tập tốt – rèn luyện tốt, góp phần xây dựng
+            quê hương, đất nước ngày càng giàu đẹp, văn minh.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    © 26/3 – Tuổi trẻ Việt Nam tự hào tiến bước dưới cờ Đoàn
+</footer>
+<script>
+function toggleGallery() {
+    const gallery = document.getElementById("gallery");
+    const btn = document.querySelector(".toggle-btn");
+
+    gallery.classList.toggle("open");
+
+    if (gallery.classList.contains("open")) {
+        btn.innerHTML = "Rút gọn ▲";
+    } else {
+        btn.innerHTML = "Xem thêm ▼";
+    }
+}
+</script>
+</body>
+  </html>
